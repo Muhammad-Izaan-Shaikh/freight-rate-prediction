@@ -1,0 +1,13 @@
+train_months,test_months,model,MAPE_%,MAE_$,rows
+Jan-May,Jun-Jul,Baseline: rate per mile x distance,8.51,153.7,9541
+Jan-May,Jun-Jul,"Tree model only (route, weight, equipment)",4.75,118.7,9541
+Jan-May,Jun-Jul,Tree model + market adjustment (final),3.18,79.6,9541
+Jan-Jun,Jul-Aug,Baseline: rate per mile x distance,7.97,172.4,9514
+Jan-Jun,Jul-Aug,"Tree model only (route, weight, equipment)",2.49,58.4,9514
+Jan-Jun,Jul-Aug,Tree model + market adjustment (final),1.86,42.1,9514
+Jan-Jul,Aug-Sep,Baseline: rate per mile x distance,8.15,186.6,9273
+Jan-Jul,Aug-Sep,"Tree model only (route, weight, equipment)",2.17,50.1,9273
+Jan-Jul,Aug-Sep,Tree model + market adjustment (final),2.2,50.7,9273
+Jan-Aug,Sep-Oct,Baseline: rate per mile x distance,8.08,175.1,9354
+Jan-Aug,Sep-Oct,"Tree model only (route, weight, equipment)",2.05,47.6,9354
+Jan-Aug,Sep-Oct,Tree model + market adjustment (final),2.61,60.9,9354
